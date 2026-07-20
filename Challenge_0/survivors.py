@@ -7,8 +7,3 @@ def findSurvivorPosition(n, k):
         captured.pop(current)
 
     return captured[0]
-
-n = int(input("Number of people: "))
-k = int(input("Eliminate every kth person: "))
-
-print("Survivor:", findSurvivorPosition(n, k))

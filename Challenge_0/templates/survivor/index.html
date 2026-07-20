@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Josephus Survivor</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='survivor/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Josephus Survivor</h1>
+
+    <p class="subtitle">
+        Find the survivor of the Josephus Problem
+    </p>
+
+    <div class="input-group">
+
+        <label>Number of People (N)</label>
+
+        <input
+            type="number"
+            id="n"
+            placeholder="Enter N">
+
+    </div>
+
+    <div class="input-group">
+
+        <label>Step Size (K)</label>
+
+        <input
+            type="number"
+            id="k"
+            placeholder="Enter K">
+
+    </div>
+
+    <button onclick="solveJosephus()">
+
+        Find Survivor
+
+    </button>
+
+    <div class="result">
+
+        <h2>Survivor Position</h2>
+
+        <p id="answer">
+
+            --
+
+        </p>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='survivor/script.js') }}"></script>
+
+</body>
+
+</html>
